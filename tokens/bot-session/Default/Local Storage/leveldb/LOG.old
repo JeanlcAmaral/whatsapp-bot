@@ -1,0 +1,14 @@
+2025/08/12-20:55:19.995 754 Reusing MANIFEST C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\Local Storage\leveldb/MANIFEST-000001
+2025/08/12-20:55:19.997 754 Recovering log #28
+2025/08/12-20:55:19.997 754 Level-0 table #31: started
+2025/08/12-20:55:19.999 754 Level-0 table #31: 14370 bytes OK
+2025/08/12-20:55:20.001 754 Delete type=0 #28
+2025/08/12-20:55:20.002 35c4 Compacting 4@0 + 1@1 files
+2025/08/12-20:55:20.004 35c4 Generated table #33@0: 52 keys, 3753 bytes
+2025/08/12-20:55:20.004 35c4 Compacted 4@0 + 1@1 files => 3753 bytes
+2025/08/12-20:55:20.005 35c4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/12-20:55:20.005 35c4 Delete type=2 #21
+2025/08/12-20:55:20.005 35c4 Delete type=2 #24
+2025/08/12-20:55:20.006 35c4 Delete type=2 #26
+2025/08/12-20:55:20.006 35c4 Delete type=2 #29
+2025/08/12-20:55:20.006 35c4 Delete type=2 #31

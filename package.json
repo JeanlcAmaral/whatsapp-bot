@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-bot",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Jean Amaral",
+  "license": "ISC",
+  "dependencies": {
+    "@wppconnect-team/wppconnect": "^1.37.3",
+    "dayjs": "^1.11.13",
+    "fs": "^0.0.1-security",
+    "google-auth-library": "^10.2.1",
+    "google-spreadsheet": "^5.0.2",
+    "venom-bot": "^5.3.0"
+  }
+}
