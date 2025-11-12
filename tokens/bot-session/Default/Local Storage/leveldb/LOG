@@ -1,3 +1,2 @@
-2025/08/14-18:51:55.304 3560 Reusing MANIFEST C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\Local Storage\leveldb/MANIFEST-000001
-2025/08/14-18:51:55.307 3560 Recovering log #32
-2025/08/14-18:51:55.307 3560 Reusing old log C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\Local Storage\leveldb/000032.log 
+2025/11/11-21:28:10.134 23aee0 Creating DB /root/whatsapp-bot-files/tokens/bot-session/Default/Local Storage/leveldb since it was missing.
+2025/11/11-21:28:10.182 23aee0 Reusing MANIFEST /root/whatsapp-bot-files/tokens/bot-session/Default/Local Storage/leveldb/MANIFEST-000001

@@ -84,8 +84,9 @@ async function carregarDados(credentials) {
 // ──────────────────────────────────────────────────────────────────────────────
 // HELPERS
 // ──────────────────────────────────────────────────────────────────────────────
-function hojeISO() {
-  return new Date().toISOString().split('T')[0];
+function agoraBrasil() {
+  const agora = new Date();
+  return agora.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' });
 }
 
 function normalizarTexto(txt) {
@@ -149,14 +150,14 @@ async function removerDemoDaPlanilha(demo) {
 }
 
 function checarLimite(numero) {
-  const hoje = hojeISO();
+  const hoje = agoraBrasil();
   const qtdHoje = registros.filter(r => r.numero === numero && r.data === hoje).length;
   return qtdHoje < LIMITE_DIARIO;
 }
 
 // Envia uma demo da plataforma especificada
 async function enviarDemo(numero, plataforma, chatId, client) {
-  const hoje = hojeISO();
+  const hoje = agoraBrasil();
 
   if (!autorizados.includes(numero)) {
     await client.sendText(chatId, '❌ Você não está autorizado a receber uma conta demo.');
@@ -221,8 +222,8 @@ async function main() {
     }, 300000);
 
     client.onMessage(async (message) => {
-      const numero = (message?.from || '').replace(/\D/g, '');
-      const texto = normalizarTexto(message?.body);
+      const numero = ((message && message.from) || '').replace(/\D/g, '');
+      const texto = normalizarTexto(message && message.body);
 
       console.log('📩', numero, '=>', texto);
 

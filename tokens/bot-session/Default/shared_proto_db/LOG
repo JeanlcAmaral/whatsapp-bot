@@ -1,3 +1,2 @@
-2025/08/14-18:51:55.397 3540 Reusing MANIFEST C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\shared_proto_db/MANIFEST-000001
-2025/08/14-18:51:55.397 3540 Recovering log #3
-2025/08/14-18:51:55.399 3540 Reusing old log C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\shared_proto_db/000003.log 
+2025/11/11-21:28:11.093 23aedf Creating DB /root/whatsapp-bot-files/tokens/bot-session/Default/shared_proto_db since it was missing.
+2025/11/11-21:28:11.150 23aedf Reusing MANIFEST /root/whatsapp-bot-files/tokens/bot-session/Default/shared_proto_db/MANIFEST-000001

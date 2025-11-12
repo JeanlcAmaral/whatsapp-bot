@@ -1,3 +1,2 @@
-2025/08/14-18:52:23.499 1f5c Reusing MANIFEST C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\GCM Store/MANIFEST-000001
-2025/08/14-18:52:23.499 1f5c Recovering log #3
-2025/08/14-18:52:23.500 1f5c Reusing old log C:\Users\pc\whatsapp-bot\tokens\bot-session\Default\GCM Store/000003.log 
+2025/11/11-21:29:15.733 23aede Creating DB /root/whatsapp-bot-files/tokens/bot-session/Default/GCM Store since it was missing.
+2025/11/11-21:29:15.746 23aede Reusing MANIFEST /root/whatsapp-bot-files/tokens/bot-session/Default/GCM Store/MANIFEST-000001
